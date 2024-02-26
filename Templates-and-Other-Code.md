@@ -1,0 +1,2 @@
+1. Zon “Check whether an input string contains a number in javascript.” Stack Overflow. https://stackoverflow.com/questions/5778020/check-whether-an-input-string-contains-a-number-in-javascript
+Borrowed regex function for determining if a string contains a number
