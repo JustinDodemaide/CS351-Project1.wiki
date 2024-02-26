@@ -1,1 +1,1 @@
-#### [Home Page](https://csweb01.csueastbay.edu/~xp1699/Project1/account.html)
+#### [Home Page](https://csweb01.csueastbay.edu/~xp1699/Project1/home.html)
